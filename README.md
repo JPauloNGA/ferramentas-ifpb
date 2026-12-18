@@ -78,7 +78,7 @@ Espaço destinado a ferramentas diversas que não se encaixam nas categorias ant
 |---|---|---|
 | Em breve | Novas ferramentas serão adicionadas futuramente. | — |
 
-### 📄 Templates
+### Templates
 
 Modelos prontos para você usar em projetos pessoais — incluindo **READMEs de perfil do GitHub**.
 
