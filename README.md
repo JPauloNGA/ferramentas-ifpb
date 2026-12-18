@@ -106,49 +106,69 @@ dir
 
 ## Como contribuir
 
-Contribuições são muito bem-vindas! Se você desenvolveu uma ferramenta que pode ajudar outros estudantes, siga os passos abaixo para colaborar com o projeto.
+Contribuições são **muito bem-vindas!** Se você desenvolveu uma ferramenta que pode ajudar outros estudantes, siga os passos abaixo para colaborar com o projeto.
 
 ### Fluxo de contribuição
 
-**1. Faça um fork** do repositório pelo botão Fork no GitHub.
+**1. Faça um fork do repositório** pelo botão **Fork** no GitHub.
 
-**2. Clone o seu fork:**
+**2. Clone o seu fork** (substitua `SEU-USUARIO` pelo seu usuário do GitHub):
 
-```bash
+```powershell
 git clone https://github.com/SEU-USUARIO/ferramentas-ifpb.git
 cd ferramentas-ifpb
 ```
 
-**3. Crie uma branch para sua contribuição:**
+**3. Adicione o repositório original como `upstream`** para conseguir sincronizar seu fork futuramente:
 
-```bash
+```powershell
+git remote add upstream https://github.com/DONO-ORIGINAL/ferramentas-ifpb.git
+```
+
+**4. Crie uma branch para sua contribuição:**
+
+```powershell
 git checkout -b feat/minha-ferramenta
 ```
 
-**4. Adicione sua ferramenta** na pasta correspondente:
+**5. Adicione sua ferramenta na pasta correspondente:**
 
-- `scripts-bat/`
-- `planilhas/`
-- `utilitarios/`
+- `scripts-bat/` — scripts `.bat`
+- `planilhas/` — planilhas `.xlsx`
+- `utilitarios/` — ferramentas diversas
 
-**5. Atualize o README.md**, adicionando sua ferramenta à tabela correspondente.
+**6. Atualize o `README.md`**, adicionando sua ferramenta à tabela correspondente.
 
-**6. Faça o commit e envie suas alterações:**
+**7. Faça o commit e envie suas alterações para o seu fork:**
 
-```bash
+```powershell
 git add .
 git commit -m "feat: adiciona ferramenta X"
 git push origin feat/minha-ferramenta
 ```
 
-**7. Abra um Pull Request** no GitHub para propor a inclusão da sua contribuição.
+**8. Caso o repositório original tenha recebido atualizações, sincronize seu fork antes de abrir o Pull Request:**
+
+```powershell
+git fetch upstream
+git checkout main
+git merge upstream/main
+git push origin main
+git checkout feat/minha-ferramenta
+git rebase main
+```
+
+**9. Abra um Pull Request no GitHub**, comparando:
+
+- **Base:** `main` do repositório original.
+- **Compare:** `feat/minha-ferramenta` do seu fork.
 
 ### Diretrizes
 
 - Mantenha o padrão de nomes das ferramentas.
-- Adicione uma linha na tabela do README descrevendo sua ferramenta.
+- Adicione uma linha na tabela do `README.md` descrevendo sua ferramenta.
 - Teste scripts e planilhas antes de enviá-los.
-- Utilize mensagens de commit descritivas (exemplo: `feat: adiciona script de instalação do Git`).
+- Utilize mensagens de commit descritivas (exemplo: `feat: adiciona script de instalação de X ferramenta`).
 - Não envie arquivos grandes, senhas ou dados pessoais.
 
 ---
