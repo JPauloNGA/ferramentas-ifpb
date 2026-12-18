@@ -61,7 +61,6 @@ Planilhas prontas para auxiliar em cálculos acadêmicos comuns no IFPB.
 | Planilha | Descrição | Download |
 |---|---|---|
 | [`Calculadora_de_Final_IFPB.xlsx`](./planilhas/Calculadora_de_Final_IFPB.xlsx) | Calcula a nota necessária para passar por final | [Baixar planilha](./planilhas/Calculadora_de_Final_IFPB.xlsx) |
-| [`calculadora-cr.xlsx`](./planilhas/calculadora-cr.xlsx) | Calcula o Coeficiente de Rendimento (CR) a partir das notas e cargas horárias. (Em breve) | [Baixar planilha](./planilhas/calculadora-cr.xlsx) |
 | [`simulador-faltas.xlsx`](./planilhas/simulador-faltas.xlsx) | Mostra quantas faltas ainda são permitidas antes de atingir o limite de reprovação por frequência. (Em breve) | [Baixar planilha](./planilhas/simulador-faltas.xlsx) |
 
 > **Formato:** todas as planilhas utilizam o formato `.xlsx`, compatível com Microsoft Excel, LibreOffice Calc e Google Planilhas.
