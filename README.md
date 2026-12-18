@@ -16,6 +16,7 @@
   - [Scripts `.bat`](#scripts-bat)
   - [Planilhas](#planilhas)
   - [Utilitários](#utilitários)
+  - [Templates](#templates)
 - [Como usar](#como-usar)
 - [Como contribuir](#como-contribuir)
 - [Avisos importantes](#avisos-importantes)
@@ -76,6 +77,20 @@ Espaço destinado a ferramentas diversas que não se encaixam nas categorias ant
 | Ferramenta | Descrição | Link |
 |---|---|---|
 | Em breve | Novas ferramentas serão adicionadas futuramente. | — |
+
+### 📄 Templates
+
+Modelos prontos para você usar em projetos pessoais — incluindo **READMEs de perfil do GitHub**.
+
+| Template | Descrição |
+|----------|-----------|
+| [`Perfil_Minimalista.md`](./templates/Perfil_Minimalista.md) | Texto simples e direto, sem imagens nem serviços externos, com apresentação curta, o que está fazendo agora e as tecnologias. |
+| [`Perfil_Estilo_Terminal.md`](./templates/Perfil_Estilo_Terminal.md) | Visual de linha de comando, com whoami, ls e cat, e badges coloridos das tecnologias. |
+| [`Perfil_Portfolio_Projetos.md`](./templates/Perfil_Portfolio_Projetos.md) | Cabeçalho centralizado, links de contato e uma tabela de projetos com descrição e tecnologias. |
+| [`Perfil_Estatisticas_Badges.md`](./templates/Perfil_Estatisticas_Badges.md) | Cabeçalho com badges, contador de visitas e gráficos automáticos de atividade e linguagens mais usadas. |
+| [`Perfil_Card.md`](./templates/Perfil_Card.md) | Cartão centralizado, com frase de efeito e seções que abrem e fecham ao clicar (projetos, tecnologias, contato). |
+
+> Veja o [guia completo](./templates/README.md) na pasta `templates/` para entender o que é um README de perfil e como ativá-lo no seu GitHub.
 
 ---
 
