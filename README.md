@@ -30,6 +30,8 @@ Este repositório reúne ferramentas criadas para **facilitar a vida de estudant
 
 A ideia é simples: **se resolve um problema recorrente, vira ferramenta aqui.**
 
+- **Observação:** por mais que essas ferramentas existam, é sempre bom pesquisar sobre e entender o que cada coisa faz. Isso é um facilitador, mas não exclui conhecimento próprio sobre a área.
+
 ### O que você encontra aqui
 
 - **Scripts `.bat`:** automatizam instalações e configurações no Windows.
@@ -42,13 +44,9 @@ A ideia é simples: **se resolve um problema recorrente, vira ferramenta aqui.**
 
 ### Scripts `.bat`
 
-Scripts para **Windows** que automatizam tarefas repetitivas, facilitando a configuração do ambiente de estudos em poucos cliques.
-
 | Script | Descrição | Como usar |
 |---|---|---|
-| [`instalar-python.bat`](./scripts-bat/instalar-python.bat) | Instala o Python e configura o `PATH` automaticamente. | Duplo clique ou `.\instalar-python.bat` no CMD. |
-| [`instalar-node.bat`](./scripts-bat/instalar-node.bat) | Instala Node.js e npm via winget. | Duplo clique. |
-| [`instalar-vscode.bat`](./scripts-bat/instalar-vscode.bat) | Instala VS Code e extensões recomendadas. | Duplo clique. |
+| [`Configurar_Git_Python_Vscode_Ambiente_ADS.bat`](./scripts-bat/Configurar_Git_Python_Vscode_Ambiente_ADS.bat) | Configura o GIT, Python, VSCode e configura o ambiente dos demais.  | Duplo clique |
 
 > **Dica:** execute os scripts como administrador caso alguma instalação falhe por falta de permissão.
 >
@@ -62,9 +60,9 @@ Planilhas prontas para auxiliar em cálculos acadêmicos comuns no IFPB.
 
 | Planilha | Descrição | Download |
 |---|---|---|
-| [`calculadora-media-ifpb.xlsx`](./planilhas/calculadora-media-ifpb.xlsx) | Calcula médias ponderadas por pesos. | [Baixar planilha](./planilhas/calculadora-media-ifpb.xlsx) |
-| [`calculadora-cr.xlsx`](./planilhas/calculadora-cr.xlsx) | Calcula o Coeficiente de Rendimento (CR) a partir das notas e cargas horárias. | [Baixar planilha](./planilhas/calculadora-cr.xlsx) |
-| [`simulador-faltas.xlsx`](./planilhas/simulador-faltas.xlsx) | Mostra quantas faltas ainda são permitidas antes de atingir o limite de reprovação por frequência. | [Baixar planilha](./planilhas/simulador-faltas.xlsx) |
+| [`Calculadora_de_Final_IFPB.xlsx`](./planilhas/Calculadora_de_Final_IFPB.xlsx) | Calcula a nota necessária para passar por final | [Baixar planilha](./planilhas/Calculadora_de_Final_IFPB.xlsx) |
+| [`calculadora-cr.xlsx`](./planilhas/calculadora-cr.xlsx) | Calcula o Coeficiente de Rendimento (CR) a partir das notas e cargas horárias. (Em breve) | [Baixar planilha](./planilhas/calculadora-cr.xlsx) |
+| [`simulador-faltas.xlsx`](./planilhas/simulador-faltas.xlsx) | Mostra quantas faltas ainda são permitidas antes de atingir o limite de reprovação por frequência. (Em breve) | [Baixar planilha](./planilhas/simulador-faltas.xlsx) |
 
 > **Formato:** todas as planilhas utilizam o formato `.xlsx`, compatível com Microsoft Excel, LibreOffice Calc e Google Planilhas.
 >
@@ -118,7 +116,7 @@ Contribuições são muito bem-vindas! Se você desenvolveu uma ferramenta que p
 **2. Clone o seu fork:**
 
 ```bash
-git clone https://github.com/JPauloNGA/ferramentas-ifpb.git
+git clone https://github.com/SEU-USUARIO/ferramentas-ifpb.git
 cd ferramentas-ifpb
 ```
 
@@ -148,7 +146,7 @@ git push origin feat/minha-ferramenta
 
 ### Diretrizes
 
-- Mantenha o padrão de nomes em letras minúsculas e separados por hífen (exemplo: `instalar-python.bat`).
+- Mantenha o padrão de nomes das ferramentas.
 - Adicione uma linha na tabela do README descrevendo sua ferramenta.
 - Teste scripts e planilhas antes de enviá-los.
 - Utilize mensagens de commit descritivas (exemplo: `feat: adiciona script de instalação do Git`).
@@ -174,8 +172,6 @@ Isso significa que você pode utilizar, modificar e compartilhar o projeto livre
 ---
 
 ## Autor
-
-Desenvolvido por estudantes do IFPB.
 
 - **GitHub:** [@JPauloNGA](https://github.com/JPauloNGA)
 - **Issues e sugestões:** [Abrir uma issue](https://github.com/JPauloNGA/ferramentas-ifpb/issues)
